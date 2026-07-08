@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;800&display=swap');
+
+:root {
+  --bg-color: #3b0918;
+  --text-main: #e8dcc4;
+  --text-muted: #a39171;
+  --accent: #d8c4ac;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; cursor: auto !important; }
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 { font-family: 'Outfit', sans-serif; }
+
+.glass-nav {
+  background: rgba(59, 9, 24, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.btn-primary {
+  background: var(--text-main);
+  color: var(--bg-color);
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover { opacity: 0.9; transform: scale(1.05); }
+
+.blur-bg { filter: blur(8px); transition: filter 0.3s ease; }
+.work-card:hover .blur-bg { filter: blur(0px); }
+
+.contact-input {
+  width: 100%; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1);
+  padding: 15px; border-radius: 10px; color: white; margin-bottom: 15px; font-family: inherit;
+}
